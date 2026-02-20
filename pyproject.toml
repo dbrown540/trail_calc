@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gpx-planner"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = ["gpxpy>=1.6.0"]
+
+[project.scripts]
+gpx-plan = "gpx_planner.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
